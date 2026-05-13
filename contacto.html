@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Credencial Laboral</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="contenedor">
+        <div class="encabezado">
+            <h1>📝 Formulario de Consulta</h1>
+            <p>Complete todos los campos</p>
+        </div>
+        
+        <div class="menu">
+            <a href="index.html">🏠 Inicio</a>
+            <a href="contacto.html" class="activo">📝 Contacto</a>
+            <a href="dashboard.php">📊 Ver Consultas</a>
+        </div>
+        
+        <div class="carta">
+            <form id="formulario">
+                <div class="campo">
+                    <label>👤 Nombre Completo:</label>
+                    <input type="text" id="nombre" placeholder="Ej: Juan Pérez">
+                    <small class="error" id="error_nombre"></small>
+                </div>
+                
+                <div class="campo">
+                    <label>📧 Correo Electrónico:</label>
+                    <input type="email" id="email" placeholder="Ej: juan@email.com">
+                    <small class="error" id="error_email"></small>
+                </div>
+                
+                <div class="campo">
+                    <label>💬 Mensaje:</label>
+                    <textarea id="mensaje" rows="4" placeholder="Escriba su consulta..."></textarea>
+                    <small class="error" id="error_mensaje"></small>
+                </div>
+                
+                <button type="submit" id="boton" disabled>Enviar Consulta</button>
+            </form>
+            
+            <div id="respuesta"></div>
+        </div>
+        
+        <div class="pie">
+            <p>Trabajo Práctico Programación Web 2 - 2026</p>
+        </div>
+    </div>
+    
+    <script src="funciones.js"></script>
+</body>
+</html>

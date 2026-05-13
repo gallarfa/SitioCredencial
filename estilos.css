@@ -1,0 +1,185 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #667eea;
+    padding: 20px;
+}
+
+.contenedor {
+    max-width: 1000px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.encabezado {
+    background: #667eea;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+.menu {
+    background: #f4f4f4;
+    padding: 15px;
+    text-align: center;
+    border-bottom: 2px solid #ddd;
+}
+
+.menu a {
+    color: #667eea;
+    text-decoration: none;
+    padding: 10px 20px;
+    margin: 0 5px;
+    border-radius: 5px;
+}
+
+.menu a:hover, .menu .activo {
+    background: #667eea;
+    color: white;
+}
+
+.carta {
+    padding: 30px;
+    min-height: 400px;
+}
+
+.campo {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+input.valido, textarea.valido {
+    border-color: #4caf50;
+}
+
+input.invalido, textarea.invalido {
+    border-color: #f44336;
+}
+
+.error {
+    color: #f44336;
+    font-size: 12px;
+    display: block;
+    margin-top: 5px;
+}
+
+button {
+    background: #667eea;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    width: 100%;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+#respuesta {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 5px;
+    display: none;
+}
+
+#respuesta.exito {
+    display: block;
+    background: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+#respuesta.error {
+    display: block;
+    background: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+/* Tabla para el dashboard */
+.tabla-contenedor {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background: #667eea;
+    color: white;
+}
+
+.filtro {
+    margin-bottom: 20px;
+    padding: 15px;
+    background: #f4f4f4;
+    border-radius: 5px;
+}
+
+.boton-filtro {
+    width: auto;
+    padding: 8px 15px;
+    margin-left: 10px;
+}
+
+.pie {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Responsive para celular */
+@media (max-width: 600px) {
+    .menu a {
+        display: inline-block;
+        margin: 5px;
+    }
+    
+    th, td {
+        font-size: 12px;
+        padding: 8px;
+    }
+    
+    .filtro input {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    
+    .boton-filtro {
+        width: 100%;
+        margin-left: 0;
+    }
+}
